@@ -1,10 +1,10 @@
 # XLpkg
 
-Local scaffold for the XLuau package registry index.
+GitHub-native package registry for XLuau packages.
 
-The real default registry lives at:
+The default XLuau package registry index lives in this repo at:
 
 `https://raw.githubusercontent.com/XLuau/XLpkg/main/index.json`
 
-This local folder is here so `xluau publish` and registry-oriented tests have a repo-native place
-to write an `index.json` without depending on external infrastructure.
+`xluau publish` in the main `XLLuau` repo updates this repo's `index.json` when both repos are
+checked out side by side.
