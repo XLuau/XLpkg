@@ -1,4 +1,13 @@
 {
   "version": 1,
-  "packages": {}
+  "packages": {
+    "json": {
+      "repo": "XLuau/xluau-json",
+      "description": "JSON encode/decode for XLuau",
+      "latest": "1.0.0",
+      "versions": [
+        "1.0.0"
+      ]
+    }
+  }
 }
